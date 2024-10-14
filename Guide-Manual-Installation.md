@@ -66,3 +66,20 @@
    sudo apt-get install mali-x11 --reinstall
    sudo apt nautilus
    ```
+
+## Install xRDP (Untuk Akses Odroid via Windows)
+
+### Ubuntu 18.04
+1. Download [script installer xRDP](https://drive.google.com/file/d/1rYJgwwi9VV9FDyVVLv8ibpS__yaDSA0V/view?usp=sharing).
+2. Pindahkan file script tersebut ke direktori **home**.
+3. Buka terminal (tidak perlu `sudo su`).
+4. Masuk ke direktori home dengan perintah:
+   ```bash
+   cd /home/odroid
+   ```
+4. Jalankan installer dengan perintah:
+   ```bash
+   bash xrdp-installer-1.1.sh
+   ```
+5. Masukkan password odroid
+6. Tunggu proses instalasi hingga selesai.
