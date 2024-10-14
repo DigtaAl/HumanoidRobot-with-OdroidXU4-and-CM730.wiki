@@ -132,6 +132,7 @@
    - **Password**: `odroid`
 
 7. Setelah login berhasil, tampilan Ubuntu di Odroid akan muncul di layar Windows kamu.
+![Ubuntu](https://wiki.odroid.com/_media/odroid-xu4/application_note/software/screenshot_from_2018-03-20_15-08-47.png?w=400&tok=75b514)
 
 ## Install OpenCV pada Odroid dengan Ubuntu 16.04
 
