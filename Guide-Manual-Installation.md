@@ -86,11 +86,10 @@
 
 ### Ubuntu 16.04
 1. Buka terminal.
-2. Ketik perintah:
+2. Ketik perintah (dengan password: odroid):
    ```bash
    sudo su
    ```
-Password: odroid
 3. Jalankan perintah berikut untuk menginstall xRDP:
    ```bash
    sudo apt-get install xrdp
