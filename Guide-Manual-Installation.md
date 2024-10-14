@@ -143,3 +143,13 @@
    sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev
    ```
 3. **Download [OpenCV 3.4.0](https://drive.google.com/file/d/1DgLnnZv24NkS3xoc8XDTd808jHg5sNuR/view?usp=sharing )**
+4. Ekstrak file **opencv-3.4.0** di direktori `/home/odroid`.
+5. Buka terminal dan masuk ke direktori **opencv**:
+  ```bash
+  cd /home/odroid/opencv-3.4.0
+  mkdir build
+  cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
+  cmake -D CMAKE_BUILD_TYPE=Release -D OPENCV_GENERATE_PKGCONFIG=ON -D CMAKE_INSTALL_PREFIX=/usr/local ..
+  make -j7
+  sudo make install
+  ```
