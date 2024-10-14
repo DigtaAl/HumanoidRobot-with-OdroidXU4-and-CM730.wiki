@@ -98,7 +98,7 @@
    sudo sed -i.bak '/fi/a #xrdp multiple users configuration \n mate-session \n' /etc/xrdp/startwm.sh
    ```
 
-## 2.2 Setting LAN Static (Digunakan untuk Mengakses Odroid via LAN)
+## Setting LAN Static (Digunakan untuk Mengakses Odroid via LAN)
 
 1. Buka **Network Connection** di Ubuntu.
 2. Klik tanda ‘+’ di pojok kiri bawah.
@@ -115,7 +115,7 @@
 
 ---
 
-## 2.3 Cara Akses Odroid via Windows
+## Cara Akses Odroid via Windows
 
 1. **Setting IP laptop** agar bisa mengakses Odroid, lakukan sebagai berikut:
    - Ubah IP Address laptop ke format **192.168.123.X**, di mana `X` adalah angka selain 1 (misalnya `192.168.123.17`).
@@ -130,7 +130,7 @@
 
 7. Setelah login berhasil, tampilan Ubuntu di Odroid akan muncul di layar Windows kamu.
 
-## 3.1 Install OpenCV pada Odroid dengan Ubuntu 16.04
+## Install OpenCV pada Odroid dengan Ubuntu 16.04
 
 1. Buka terminal dan jalankan perintah (dengan password: odroid):
    ```bash
@@ -152,4 +152,26 @@
    cmake -D CMAKE_BUILD_TYPE=Release -D OPENCV_GENERATE_PKGCONFIG=ON -D CMAKE_INSTALL_PREFIX=/usr/local ..
    make -j7
    sudo make install
+   ```
+
+## 3.2 Install OpenCV pada Odroid dengan Ubuntu 18.04
+
+1. Ekstrak file **opencv-3.4.0** di direktori `/home/odroid`.
+2. Ekstrak file **opencv_contrib-3.4.0** di folder root.
+3. Rename folder **opencv_contrib-3.4.0** menjadi **opencv_contrib-3.4.1**.
+4. Buka terminal dan jalankan perintah:
+   ```bash
+   cd /home/odroid/opencv-3.4.0
+   mkdir build
+   cd build
+   cmake -D CMAKE_BUILD_TYPE=RELEASE \
+       -D CMAKE_INSTALL_PREFIX=/usr/local \
+       -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib-3.4.1/modules \
+       -D ENABLE_NEON=ON \
+       -D ENABLE_VFPV3=ON \
+       -D WITH_OPENCL=ON \
+       -D WITH_JASPER=OFF \
+       -D BUILD_TESTS=OFF \
+       -D INSTALL_PYTHON_EXAMPLES=OFF \
+       -D BUILD_EXAMPLES=OFF ..
    ```
