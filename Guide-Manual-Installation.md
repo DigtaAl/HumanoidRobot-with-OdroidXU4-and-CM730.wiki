@@ -33,3 +33,28 @@
 5. Cari tulisan berikut:
    ```bash
    # setenv
+```
+6. **Hilangkan tanda pagar `#` sebelum `setenv`, lalu SAVE.**
+7. Tancapkan kembali eMMC ke Odroid.
+
+## Startup Pertama Odroid XU4
+1. Pasang eMMC ke Odroid XU4.
+2. Hubungkan **HDMI** ke monitor.
+3. Tancapkan power, pastikan tegangan 5V.
+4. Odroid akan menyala, mati, dan kemudian menyala kembali.
+5. Tunggu sampai monitor menampilkan halaman welcome Ubuntu.
+6. Hubungkan ke internet melalui **WIFI** atau **LAN**.
+
+## Update dan Instalasi Driver
+1. Buka terminal dan jalankan perintah berikut:
+   ```bash
+   sudo killall apt apt-get
+   sudo rm /var/lib/apt/lists/lock
+   sudo rm /var/cache/apt/archives/lock
+   sudo rm /var/lib/dpkg/lock*
+   sudo dpkg --configure -a
+   sudo apt-get install libbluetooth-dev
+   sudo apt update
+   sudo apt upgrade
+   sudo apt dist-upgrade
+   sudo reboot
