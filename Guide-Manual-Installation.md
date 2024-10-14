@@ -83,3 +83,17 @@
    ```
 5. Masukkan password odroid
 6. Tunggu proses instalasi hingga selesai.
+
+### Ubuntu 16.04
+1. Buka terminal.
+2. Ketik perintah:
+   ```bash
+   sudo su
+   ```
+Password: odroid
+3. Jalankan perintah berikut untuk menginstall xRDP:
+   ```bash
+   sudo apt-get install xrdp
+   sudo apt-get update
+   sudo apt-get install mate-core mate-desktop-environment mate-notification-daemon
+   ```
