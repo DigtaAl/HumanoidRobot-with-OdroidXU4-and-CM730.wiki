@@ -33,7 +33,7 @@
 5. Cari tulisan berikut:
    ```bash
    # setenv
-```
+   ```
 6. **Hilangkan tanda pagar `#` sebelum `setenv`, lalu SAVE.**
 7. Tancapkan kembali eMMC ke Odroid.
 
@@ -58,3 +58,4 @@
    sudo apt upgrade
    sudo apt dist-upgrade
    sudo reboot
+   ```
