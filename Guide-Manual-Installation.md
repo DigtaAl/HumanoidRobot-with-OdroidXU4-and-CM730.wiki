@@ -129,3 +129,17 @@
    - **Password**: `odroid`
 
 7. Setelah login berhasil, tampilan Ubuntu di Odroid akan muncul di layar Windows kamu.
+
+## 3.1 Install OpenCV pada Odroid dengan Ubuntu 16.04
+
+1. Buka terminal dan jalankan perintah (dengan password: odroid):
+   ```bash
+   sudo su
+   ```
+2. Instalasi beberapa dependensi:
+   ```bash
+   sudo apt-get install build-essential
+   sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
+   sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev
+   ```
+3. **Download [OpenCV 3.4.0](https://www.balena.io/etcher/)**
