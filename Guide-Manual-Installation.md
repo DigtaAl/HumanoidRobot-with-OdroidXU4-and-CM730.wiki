@@ -186,3 +186,14 @@
    ln -s /usr/bin/gcc-5 /usr/bin/gcc
    ln -s /usr/bin/g++-5 /usr/bin/g++
    ```
+
+## Install darwin library
+  ```bash
+  sudo apt-get install g++
+  sudo apt-get install manpages-dev
+  sudo apt-get install libjpeg62-dev libncurses5-dev
+  sudo apt-get install openssh-server
+  sudo apt-get install subversion
+  sudo apt-get install madplay
+  sudo apt-get install guvcview
+  ```
