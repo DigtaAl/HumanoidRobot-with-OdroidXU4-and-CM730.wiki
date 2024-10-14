@@ -142,4 +142,4 @@
    sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
    sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev
    ```
-3. **Download [OpenCV 3.4.0](https://www.balena.io/etcher/)**
+3. **Download [OpenCV 3.4.0](https://drive.google.com/file/d/1DgLnnZv24NkS3xoc8XDTd808jHg5sNuR/view?usp=sharing )**
