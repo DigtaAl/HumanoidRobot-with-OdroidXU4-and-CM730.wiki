@@ -4,7 +4,7 @@
 1. **Siapkan eMMC**
 2. **Siapkan card reader**
 3. **Siapkan converter eMMC to microSD**
-4. **Download [balenaEtcher](https://www.balena.io/etcher/)**
+4. **Download [BalenaEtcher](https://www.balena.io/etcher/)**
 
 ## Download File Image Ubuntu Odroid-XU4
 - **Ubuntu 18.04:**
@@ -18,7 +18,8 @@
   (Contoh: `ubuntu-16.04-4.14-mate-odroid-xu4-20180501.img.xz`)
 
 ## Proses Flashing eMMC
-1. Install dan jalankan **balenaEtcher**.
+1. Install dan jalankan **BalenaEtcher**.
+![BalenaEtcher](https://img.utdstc.com/screen/482/355/482355a38061f7f7e2c94a1f556c847a550c4c647ecaedc5ceb3237d15b64f91:600)
 2. Pilih image yang sudah diunduh.
 3. Tancapkan card reader yang sudah berisi eMMC dan converter microSD.
 4. Pilih target ke **USB card reader** (pastikan tidak ada flashdisk lain yang tertancap).
