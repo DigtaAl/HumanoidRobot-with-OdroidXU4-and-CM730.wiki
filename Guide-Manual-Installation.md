@@ -32,7 +32,8 @@
 4. Cari file bernama "boot" dan buka dengan Notepad++ atau notepad biasa.
 5. Cari tulisan berikut:
    ```bash
-   # setenv
+   # 1366x768 without monitor data using generic information
+   # setenv videoconfig "drm kms helper.edid firmware=edid/1366x766.bin"
    ```
 6. **Hilangkan tanda pagar `#` sebelum `setenv`, lalu SAVE.**
 7. Tancapkan kembali eMMC ke Odroid.
@@ -58,4 +59,10 @@
    sudo apt upgrade
    sudo apt dist-upgrade
    sudo reboot
+   ```
+
+2. Setelah restart, buka terminal lagi (khusus Ubuntu 18) dan jalankan:
+   ```bash
+   sudo apt-get install mali-x11 --reinstall
+   sudo apt nautilus
    ```
