@@ -124,6 +124,7 @@
 
 2. Hubungkan kabel **LAN** ke Odroid.
 3. Buka aplikasi **Remote Desktop Connection** di Windows (cari di search bar).
+![RemoteDesktop](https://i.ytimg.com/vi/RHGYx921Q9I/maxresdefault.jpg)
 4. Masukkan IP: `192.168.123.1`, lalu klik **Connect**.
 5. Jika ada notifikasi keamanan, klik **YES**.
 6. Akan muncul layar login. Masukkan:
