@@ -1,1 +1,35 @@
-Test
+# Instalasi Ubuntu di Odroid XU-4
+
+## Persiapan
+1. **Siapkan eMMC**
+2. **Siapkan card reader**
+3. **Siapkan converter eMMC to microSD**
+4. **Download [balenaEtcher](https://www.balena.io/etcher/)**
+
+## Download File Image Ubuntu Odroid-XU4
+- **Ubuntu 18.04:**
+  [Unduh file Ubuntu 18.04](https://odroid.in/ubuntu_18.04lts/XU3_XU4_MC1_HC1_HC2/ubuntu-18.04.3-4.14-mate-odroid-xu4-20190929.img.xz)  
+  Pastikan file bernama `XU4` dengan ukuran lebih dari 1GB dan format akhir `.img.xz`  
+  (Contoh: `ubuntu-18.04-4.14-mate-odroid-xu4-20180501.img.xz`)
+
+- **Ubuntu 16.04:**
+  [Unduh file Ubuntu 16.04](https://odroid.in/ubuntu_16.04lts/ubuntu-16.04-mate-odroid-xu3-20161011.img.xz)  
+  Pastikan file memiliki ukuran lebih dari 1GB dan format akhir `.img.xz`  
+  (Contoh: `ubuntu-16.04-4.14-mate-odroid-xu4-20180501.img.xz`)
+
+## Proses Flashing eMMC
+1. Install dan jalankan **balenaEtcher**.
+2. Pilih image yang sudah diunduh.
+3. Tancapkan card reader yang sudah berisi eMMC dan converter microSD.
+4. Pilih target ke **USB card reader** (pastikan tidak ada flashdisk lain yang tertancap).
+5. Klik **Flash**.
+6. Tunggu proses selesai.
+
+## Pengaturan Monitor (Jika Tidak Tampil di Layar)
+1. Tancapkan card reader yang sudah berisi eMMC.
+2. Abaikan notifikasi untuk format.
+3. Buka disk boot.
+4. Cari file bernama "boot" dan buka dengan Notepad++ atau notepad biasa.
+5. Cari tulisan berikut:
+   ```bash
+   # setenv
