@@ -1,5 +1,5 @@
 ---
 
-© 2024 [Nama Anda]. All rights reserved.
+© 2024 [Rifky Andigta Al-Fathir]. All rights reserved.
 
-Contact: [email@example.com](mailto:email@example.com) | [Website](https://example.com)
+Contact: [digtaalfathir36@gmail.com](mailto:email@example.com) | [Website](https://example.com)
