@@ -154,7 +154,7 @@
    sudo make install
    ```
 
-## 3.2 Install OpenCV pada Odroid dengan Ubuntu 18.04
+## Install OpenCV pada Odroid dengan Ubuntu 18.04
 
 1. Ekstrak file **opencv-3.4.0** di direktori `/home/odroid`.
 2. Ekstrak file **opencv_contrib-3.4.0** di folder root.
@@ -174,4 +174,17 @@
        -D BUILD_TESTS=OFF \
        -D INSTALL_PYTHON_EXAMPLES=OFF \
        -D BUILD_EXAMPLES=OFF ..
+   make -j4
+   sudo make install
+   sudo ldconfig
+   ```
+
+### Install OpenCV pada Odroid dengan Ubuntu 18.04
+1. Turunkan versi compiler ubuntu
+   ```bash
+   apt-get install g++-5-multilib
+   rm /usr/bin/gcc
+   rm /usr/bin/g++
+   ln -s /usr/bin/gcc-5 /usr/bin/gcc
+   ln -s /usr/bin/g++-5 /usr/bin/g++
    ```
