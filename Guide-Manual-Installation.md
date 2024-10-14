@@ -178,9 +178,7 @@
    sudo make install
    sudo ldconfig
    ```
-
-### Install OpenCV pada Odroid dengan Ubuntu 18.04
-1. Turunkan versi compiler ubuntu
+5. Turunkan versi compiler ubuntu
    ```bash
    apt-get install g++-5-multilib
    rm /usr/bin/gcc
