@@ -119,6 +119,7 @@
 ## Cara Akses Odroid via Windows
 
 1. **Setting IP laptop** agar bisa mengakses Odroid, lakukan sebagai berikut:
+![SettingIP](https://www.gigantika.co.id/wp-content/uploads/2022/08/image-6.png)
    - Ubah IP Address laptop ke format **192.168.123.X**, di mana `X` adalah angka selain 1 (misalnya `192.168.123.17`).
 
 2. Hubungkan kabel **LAN** ke Odroid.
