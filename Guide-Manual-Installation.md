@@ -97,3 +97,35 @@
    sudo apt-get install mate-core mate-desktop-environment mate-notification-daemon
    sudo sed -i.bak '/fi/a #xrdp multiple users configuration \n mate-session \n' /etc/xrdp/startwm.sh
    ```
+
+## 2.2 Setting LAN Static (Digunakan untuk Mengakses Odroid via LAN)
+
+1. Buka **Network Connection** di Ubuntu.
+2. Klik tanda ‘+’ di pojok kiri bawah.
+3. Pilih **Connection Type: Ethernet** dan klik **Create**.
+4. Pada tab **Ethernet**, isi **Connection Name** dengan “LAN”.
+5. Pindah ke tab **IPv4 Settings**, ganti **Method** dari "Automatic" menjadi "Manual".
+6. Klik **Add** dan isi sebagai berikut:
+   - **Address**: `192.168.123.1`
+   - **Netmask**: `255.255.255.0`
+   - **Gateway**: (kosongkan).
+7. Klik **Save** untuk menyimpan pengaturan.
+
+> **Catatan**: Setelah setting ini, koneksi internet via LAN tidak akan berfungsi. Kamu harus menggunakan **WiFi** untuk akses internet.
+
+---
+
+## 2.3 Cara Akses Odroid via Windows
+
+1. **Setting IP laptop** agar bisa mengakses Odroid, lakukan sebagai berikut:
+   - Ubah IP Address laptop ke format **192.168.123.X**, di mana `X` adalah angka selain 1 (misalnya `192.168.123.17`).
+
+2. Hubungkan kabel **LAN** ke Odroid.
+3. Buka aplikasi **Remote Desktop Connection** di Windows (cari di search bar).
+4. Masukkan IP: `192.168.123.1`, lalu klik **Connect**.
+5. Jika ada notifikasi keamanan, klik **YES**.
+6. Akan muncul layar login. Masukkan:
+   - **Username**: `odroid`
+   - **Password**: `odroid`
+
+7. Setelah login berhasil, tampilan Ubuntu di Odroid akan muncul di layar Windows kamu.
